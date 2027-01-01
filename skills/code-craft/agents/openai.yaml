@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码审查与安全重构"
+  short_description: "PR 可维护性评审、复杂热点扫描、行为等价小步重构与反盲从评审接收协议"
+  default_prompt: "使用 $code-craft 帮我审查这段代码或制定安全重构方案"
+
+policy:
+  allow_implicit_invocation: true

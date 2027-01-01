@@ -1,0 +1,7 @@
+interface:
+  display_name: "规格锚定与方案评审"
+  short_description: "开工前钉死可证伪规格卡（spec.md）与微粒度计划，为下游强审提供基准"
+  default_prompt: "使用 $spec-forge 帮我梳理需求并输出可证伪的规格与实施计划"
+
+policy:
+  allow_implicit_invocation: true

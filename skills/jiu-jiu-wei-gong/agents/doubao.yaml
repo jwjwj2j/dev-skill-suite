@@ -1,0 +1,7 @@
+interface:
+  display_name: "久久为功"
+  short_description: "代码写完、说完成前的收口总闸门：十问自审、跨技能接缝审查、项目风险配置与门禁聚合"
+  default_prompt: "使用 $jiu-jiu-wei-gong 对本轮改动做交付前自审"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "界面美学打磨"
+  short_description: "软件与游戏 UI 高定视觉打磨：686 条 BM25 设计库、组件设计规则、DESIGN.md、5 动词流与实机 Chrome 门禁"
+  default_prompt: "使用 $ui-polish 帮我把界面打磨到高定水准"
+
+policy:
+  allow_implicit_invocation: true

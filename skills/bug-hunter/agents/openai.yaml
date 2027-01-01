@@ -1,0 +1,7 @@
+interface:
+  display_name: "证据驱动根因排障"
+  short_description: "系统化排障：最小复现、二分取证、三击架构熔断、红→绿回归用例与同类扫描"
+  default_prompt: "使用 $bug-hunter 帮我定位并根治这个问题"
+
+policy:
+  allow_implicit_invocation: true
